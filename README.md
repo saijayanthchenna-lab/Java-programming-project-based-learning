@@ -1,12 +1,12 @@
 Java Programming – Project Based Learning
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk" />
-  <img src="https://img.shields.io/badge/Project-Based-Learning-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Academic%20Project-success?style=for-the-badge" />
-</p><p align="center">
-  **A collection of Java programming concepts, practical implementations, and project-based applications developed as part of the Java Programming PBL course.**
-</p>---
+<div align="center">"Java" (https://img.shields.io/badge/Java-Programming-orange?style=for-the-badge&logo=openjdk)
+"PBL" (https://img.shields.io/badge/Project-Based_Learning-blue?style=for-the-badge)
+"Status" (https://img.shields.io/badge/Status-Academic_Project-success?style=for-the-badge)
+
+A collection of Java programming concepts, practical implementations, and project-based applications developed as part of the Java Programming PBL course.
+
+</div>---
 
 📌 About the Repository
 
@@ -16,15 +16,16 @@ This repository showcases our learning and practical implementation of Java prog
 
 The primary objective is to strengthen programming fundamentals, understand Object-Oriented Programming (OOP), explore advanced Java features, and apply theoretical concepts to real-world scenarios.
 
-It also includes project documentation and implementation files developed as part of the academic PBL curriculum.
+It also includes project documentation, practical implementations, and application development work completed as part of our academic PBL curriculum.
 
 🎯 Objectives
 
 - Develop strong programming fundamentals using Java.
 - Understand and implement Object-Oriented Programming concepts.
-- Explore Java Collections Framework and exception handling.
+- Explore the Java Collections Framework and exception handling.
 - Learn multithreading and synchronization.
-- Work with file handling, serialization, and Java APIs.
+- Work with file handling and serialization.
+- Understand Lambda Expressions and Stream API.
 - Apply Java concepts to practical, scenario-based problems.
 - Develop functional applications through project-based learning.
 
@@ -36,7 +37,7 @@ JavaFX| Graphical User Interface development
 Maven| Project and dependency management
 JDK| Java development environment
 Git| Version control
-GitHub| Source code hosting and collaboration
+GitHub| Source code hosting
 VS Code / IntelliJ IDEA| Development environment
 
 📚 Concepts Covered
@@ -62,7 +63,9 @@ VS Code / IntelliJ IDEA| Development environment
 - Exception Handling
 - Packages
 - Collections Framework
-- ArrayList, Vector and HashMap
+- ArrayList
+- Vector
+- HashMap
 - Lambda Expressions
 - Functional Interfaces
 - Stream API
@@ -75,12 +78,14 @@ VS Code / IntelliJ IDEA| Development environment
 - Inter-thread Communication
 - Producer-Consumer Problem
 
-5. File Handling & Advanced Features
+5. File Handling and Advanced Features
 
 - File Input and Output
 - Serialization and Deserialization
 - Annotations
 - Generics
+
+---
 
 🚀 Major Project
 
@@ -98,6 +103,10 @@ Project Objectives:
 - Develop a structured and user-friendly application.
 - Demonstrate practical Java programming skills.
 
+Project Documentation: Available in this repository.
+
+---
+
 💻 Getting Started
 
 Follow these steps to access and run the projects.
@@ -105,7 +114,7 @@ Follow these steps to access and run the projects.
 Prerequisites
 
 - Java Development Kit (JDK)
-- Maven (where required)
+- Apache Maven (where required)
 - An IDE such as IntelliJ IDEA, Eclipse, or VS Code
 - Git
 
@@ -131,6 +140,8 @@ mvn clean javafx:run
 
 Note: Follow the individual project's instructions and configure the required dependencies before execution.
 
+---
+
 📖 Learning Outcomes
 
 Through this project-based learning experience, we aim to:
@@ -140,7 +151,8 @@ Through this project-based learning experience, we aim to:
 - Understand practical applications of OOP concepts.
 - Gain experience in developing Java applications.
 - Improve debugging and problem-solving skills.
-- Build a foundation for advanced Java development.
+- Understand advanced Java programming features.
+- Build a foundation for advanced software development.
 
 ---
 
@@ -158,7 +170,7 @@ S.No.| Name| Roll Number
 5| CHARITH VINAY CHIGURUPATI| 2025DCSBT10185
 6| CHAVA KUMARA SWAMY| 2025DCSBT10188
 
-Institution Details
+🏛️ Institution Details
 
 Vasireddy Venkatadri Institute of Technology (VVIT)
 
@@ -168,14 +180,16 @@ Department of Computer Science and Engineering
 
 🙏 Acknowledgement
 
-We express our sincere gratitude to our faculty members and institution for providing us with the opportunity to learn and implement Java programming concepts through Project Based Learning.
+We express our sincere gratitude to our faculty members and Vasireddy Venkatadri Institute of Technology for providing us with the opportunity to learn and implement Java programming concepts through Project Based Learning.
 
 This repository represents our teamwork, continuous learning, practical implementation, and exploration of Java programming.
 
 ---
 
-<p align="center">⭐ Learn • Code • Build • Improve 🚀
+<div align="center">⭐ Learn • Code • Build • Improve 🚀
 
 Thank You for Visiting Our Repository!
 
-</p>
+"Visitors" (https://visitor-badge.laobi.icu/badge?page_id=saijayanthchenna-lab.Java-programming-project-based-learning)
+
+</div>
