@@ -1,6 +1,6 @@
 # Banking and Loan Management System
 
-JavaFX + Maven project created from the Java source you provided.
+JavaFX + Maven project created from the Java 
 
 ## Requirements
 - JDK 17 or newer
