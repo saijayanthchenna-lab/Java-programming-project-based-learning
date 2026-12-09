@@ -178,7 +178,7 @@ Through this project-based learning experience, we aim to:
 
 ### 🏛️ Institution Details
 
-**Vasireddy Venkatadri Institute of Technology (VVIT)**
+**Vasireddy Venkatadri International Technological University (VVITU)**
 
 Department of Computer Science and Engineering
 
@@ -186,7 +186,7 @@ Department of Computer Science and Engineering
 
 ## 🙏 Acknowledgement
 
-We express our sincere gratitude to our faculty members and Vasireddy Venkatadri Institute of Technology for providing us with the opportunity to learn and implement Java programming concepts through Project Based Learning.
+We express our sincere gratitude to our faculty members and Vasireddy Venkatadri International Technological University for providing us with the opportunity to learn and implement Java programming concepts through Project Based Learning.
 
 This repository represents our teamwork, continuous learning, practical implementation, and exploration of Java programming.
 
